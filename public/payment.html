@@ -52,8 +52,8 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-
   <div class="card">
     <span class="badge">50% OFF — Founding Member</span>
     <div class="price">
-      <div class="original">¥35,000</div>
-      <div class="current"><span class="currency">¥</span>17,500</div>
+      
+      <div class="current"><span class="currency"></span>Contact us</div>
       <div class="period">one-time · lifetime access</div>
     </div>
     <ul class="features">
@@ -82,8 +82,8 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-
         <div class="detail">Contact wangguigui@correctover.com for bank details</div>
       </div>
       <div class="method" onclick="selectMethod('usdc')">
-        <h3>USDC (Base Chain)</h3>
-        <p>Crypto payment — stablecoin on Base</p>
+        <h3>Wire / Payoneer</h3>
+        <p>Invoice payment — stablecoin on Base</p>
         <div class="detail">Address: 0x... (contact for address)</div>
       </div>
       <div class="method" onclick="selectMethod('stripe')">
@@ -120,7 +120,7 @@ setInterval(updateCountdown, 1000);
 updateCountdown();
 
 function selectMethod(method) {
-  const names = { alipay: 'Alipay', bank: 'Bank Transfer', usdc: 'USDC', stripe: 'Credit Card' };
+  const names = { alipay: 'Alipay', bank: 'Bank Transfer', usdc: 'Invoice', stripe: 'Credit Card' };
   const subject = encodeURIComponent('Founding Member Payment - ' + names[method]);
   const body = encodeURIComponent('Hi Guigui,\n\nI want to pay via ' + names[method] + '.\n\nCompany: \n\nThanks!');
   window.location.href = `mailto:wangguigui@correctover.com?subject=${subject}&body=${body}`;
