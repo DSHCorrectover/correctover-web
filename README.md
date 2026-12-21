@@ -49,7 +49,7 @@ Share your scan results → Unlock premium features:
 | 1 friend | Detailed report |
 | 3 friends | API access (100 scans/month) |
 | 10 friends | Founding Member discount (50% OFF) |
-| 25 friends | Free full audit (worth ¥35,000) |
+| 25 friends | Free full audit |
 
 Your unique link: `https://7adbffc3.correctover-web.pages.dev/scan.html?ref=YOUR_ID`
 
@@ -63,7 +63,7 @@ Your unique link: `https://7adbffc3.correctover-web.pages.dev/scan.html?ref=YOUR
 - ✅ Lifetime 50% discount
 - ✅ Quarterly security reviews (Year 1 free)
 
-**Investment**: ¥17,500 (normally ¥35,000)  
+**Investment**: contact wangguigui@correctover.com  
 **Payment**: https://7adbffc3.correctover-web.pages.dev/payment.html
 
 ## 🛠️ Technology Stack
